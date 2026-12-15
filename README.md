@@ -77,4 +77,4 @@ The data flows through three layers inside Snowflake (`THAITASTE_SHOP`):
 * **Payment Preferences:** Mobile Banking, Card, TrueMoney, and PromptPay account for the majority of checkout volume.
 * **Data Quality:** 100% pass rate across all 6 automated checks (zero duplicates, zero orphaned keys, and full status sync).
 
-
+![ThaiTaste Dashboardr](img/thaitaste_dashboard.png)

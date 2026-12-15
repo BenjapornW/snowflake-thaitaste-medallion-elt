@@ -1,0 +1,858 @@
+{
+  "spec_version": 2,
+  "spec_revision": 24,
+  "package_version": "2.24.2",
+  "version": 2,
+  "title": "ThaiTaste Shop — Executive Analytics",
+  "tabs": [
+    {
+      "tab_id": "tab-0",
+      "title": "",
+      "tiles": [
+        {
+          "tile_id": "chart-82737890cc5c",
+          "title": "Total Net Revenue (THB)",
+          "type": "chart",
+          "spec": {
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "width": 400,
+            "height": 200,
+            "padding": 0,
+            "params": [
+              {
+                "name": "__scorecard_reveal",
+                "value": 1
+              },
+              {
+                "name": "__scorecard_pulse",
+                "value": 0
+              }
+            ],
+            "data": {
+              "name": "values"
+            },
+            "transform": [
+              {
+                "calculate": "(isValid(datum['TOTAL_NET_REVENUE_THB']) && isNumber(datum['TOTAL_NET_REVENUE_THB'])) ? (abs(datum['TOTAL_NET_REVENUE_THB']) >= 1e9 ? format(datum['TOTAL_NET_REVENUE_THB'] / 1e9, '.0f') + 'B' : abs(datum['TOTAL_NET_REVENUE_THB']) >= 1e6 ? format(datum['TOTAL_NET_REVENUE_THB'] / 1e6, '.0f') + 'M' : abs(datum['TOTAL_NET_REVENUE_THB']) >= 1e3 ? format(datum['TOTAL_NET_REVENUE_THB'] / 1e3, '.0f') + 'K' : format(datum['TOTAL_NET_REVENUE_THB'], ',.0f')) : 'N/A'",
+                "as": "bigNumberText"
+              },
+              {
+                "calculate": "(isValid(datum['TOTAL_NET_REVENUE_THB']) && isNumber(datum['TOTAL_NET_REVENUE_THB'])) ? format(datum['TOTAL_NET_REVENUE_THB'], ',.0f') : 'N/A'",
+                "as": "bigNumberFullText"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__toneKey"
+              },
+              {
+                "calculate": "!(isValid(datum['TOTAL_NET_REVENUE_THB']) && isNumber(datum['TOTAL_NET_REVENUE_THB'])) ? '#5d6a85' : ('#1e252f')",
+                "as": "__numberColor"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__chartKey"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__lineColor"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__chartColor"
+              }
+            ],
+            "layer": [
+              {
+                "name": "scorecard_number",
+                "transform": [
+                  {
+                    "window": [
+                      {
+                        "op": "row_number",
+                        "as": "__row"
+                      }
+                    ]
+                  },
+                  {
+                    "filter": "datum.__row == 1"
+                  }
+                ],
+                "mark": {
+                  "type": "text",
+                  "align": "center",
+                  "baseline": "middle",
+                  "fontWeight": 550,
+                  "fontSize": {
+                    "expr": "width >= 140 ? 36 : (width >= 90 ? 24 : 14)"
+                  },
+                  "limit": {
+                    "expr": "width - 8"
+                  },
+                  "color": {
+                    "expr": "datum['__numberColor']"
+                  }
+                },
+                "encoding": {
+                  "x": {
+                    "value": {
+                      "expr": "width / 2"
+                    }
+                  },
+                  "y": {
+                    "value": {
+                      "expr": "(height + 28) / 2"
+                    }
+                  },
+                  "text": {
+                    "field": "bigNumberText"
+                  }
+                }
+              }
+            ],
+            "config": {
+              "view": {
+                "stroke": null
+              },
+              "mark": {
+                "tooltip": false
+              }
+            },
+            "usermeta": {
+              "snowflake": {
+                "chartConfig": {
+                  "dataLabels": {
+                    "enabled": false
+                  },
+                  "format": {
+                    "abbreviateNumbers": true
+                  }
+                },
+                "chartType": "scorecard",
+                "scorecardConfig": {
+                  "currentColumn": "TOTAL_NET_REVENUE_THB",
+                  "labelField": "",
+                  "format": "decimal",
+                  "deltaColorMode": "increasesBetter",
+                  "comparisonMode": "manual",
+                  "prevColumn": "",
+                  "seriesField": "",
+                  "seriesBucketField": "",
+                  "seriesValueField": ""
+                },
+                "fullTextMarks": [
+                  {
+                    "mark": "scorecard_number_marks",
+                    "field": "bigNumberFullText"
+                  }
+                ]
+              }
+            },
+            "title": ""
+          },
+          "datasources": [
+            "ds-chart-82737890cc5c"
+          ]
+        },
+        {
+          "tile_id": "chart-1921b63a9bf7",
+          "title": "Total Active & Completed Orders",
+          "type": "chart",
+          "spec": {
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "width": 400,
+            "height": 200,
+            "padding": 0,
+            "params": [
+              {
+                "name": "__scorecard_reveal",
+                "value": 1
+              },
+              {
+                "name": "__scorecard_pulse",
+                "value": 0
+              }
+            ],
+            "data": {
+              "name": "values"
+            },
+            "transform": [
+              {
+                "calculate": "(isValid(datum['TOTAL_ORDERS']) && isNumber(datum['TOTAL_ORDERS'])) ? (abs(datum['TOTAL_ORDERS']) >= 1e9 ? format(datum['TOTAL_ORDERS'] / 1e9, '.0f') + 'B' : abs(datum['TOTAL_ORDERS']) >= 1e6 ? format(datum['TOTAL_ORDERS'] / 1e6, '.0f') + 'M' : abs(datum['TOTAL_ORDERS']) >= 1e3 ? format(datum['TOTAL_ORDERS'] / 1e3, '.0f') + 'K' : format(datum['TOTAL_ORDERS'], ',.0f')) : 'N/A'",
+                "as": "bigNumberText"
+              },
+              {
+                "calculate": "(isValid(datum['TOTAL_ORDERS']) && isNumber(datum['TOTAL_ORDERS'])) ? format(datum['TOTAL_ORDERS'], ',.0f') : 'N/A'",
+                "as": "bigNumberFullText"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__toneKey"
+              },
+              {
+                "calculate": "!(isValid(datum['TOTAL_ORDERS']) && isNumber(datum['TOTAL_ORDERS'])) ? '#5d6a85' : ('#1e252f')",
+                "as": "__numberColor"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__chartKey"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__lineColor"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__chartColor"
+              }
+            ],
+            "layer": [
+              {
+                "name": "scorecard_number",
+                "transform": [
+                  {
+                    "window": [
+                      {
+                        "op": "row_number",
+                        "as": "__row"
+                      }
+                    ]
+                  },
+                  {
+                    "filter": "datum.__row == 1"
+                  }
+                ],
+                "mark": {
+                  "type": "text",
+                  "align": "center",
+                  "baseline": "middle",
+                  "fontWeight": 550,
+                  "fontSize": {
+                    "expr": "width >= 140 ? 36 : (width >= 90 ? 24 : 14)"
+                  },
+                  "limit": {
+                    "expr": "width - 8"
+                  },
+                  "color": {
+                    "expr": "datum['__numberColor']"
+                  }
+                },
+                "encoding": {
+                  "x": {
+                    "value": {
+                      "expr": "width / 2"
+                    }
+                  },
+                  "y": {
+                    "value": {
+                      "expr": "(height + 28) / 2"
+                    }
+                  },
+                  "text": {
+                    "field": "bigNumberText"
+                  }
+                }
+              }
+            ],
+            "config": {
+              "view": {
+                "stroke": null
+              },
+              "mark": {
+                "tooltip": false
+              }
+            },
+            "usermeta": {
+              "snowflake": {
+                "chartConfig": {
+                  "dataLabels": {
+                    "enabled": false
+                  },
+                  "format": {
+                    "abbreviateNumbers": true
+                  }
+                },
+                "chartType": "scorecard",
+                "scorecardConfig": {
+                  "currentColumn": "TOTAL_ORDERS",
+                  "labelField": "",
+                  "format": "decimal",
+                  "deltaColorMode": "increasesBetter",
+                  "comparisonMode": "manual",
+                  "prevColumn": "",
+                  "seriesField": "",
+                  "seriesBucketField": "",
+                  "seriesValueField": ""
+                },
+                "fullTextMarks": [
+                  {
+                    "mark": "scorecard_number_marks",
+                    "field": "bigNumberFullText"
+                  }
+                ]
+              }
+            },
+            "title": ""
+          },
+          "datasources": [
+            "ds-chart-1921b63a9bf7"
+          ]
+        },
+        {
+          "tile_id": "chart-deb24176f49e",
+          "title": "Clickstream Session Conversion Rate (%)",
+          "type": "chart",
+          "spec": {
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "width": 400,
+            "height": 200,
+            "padding": 0,
+            "params": [
+              {
+                "name": "__scorecard_reveal",
+                "value": 1
+              },
+              {
+                "name": "__scorecard_pulse",
+                "value": 0
+              }
+            ],
+            "data": {
+              "name": "values"
+            },
+            "transform": [
+              {
+                "calculate": "(isValid(datum['CONVERSION_RATE_PCT']) && isNumber(datum['CONVERSION_RATE_PCT'])) ? (abs(datum['CONVERSION_RATE_PCT']) >= 1e9 ? format(datum['CONVERSION_RATE_PCT'] / 1e9, '.0f') + 'B' : abs(datum['CONVERSION_RATE_PCT']) >= 1e6 ? format(datum['CONVERSION_RATE_PCT'] / 1e6, '.0f') + 'M' : abs(datum['CONVERSION_RATE_PCT']) >= 1e3 ? format(datum['CONVERSION_RATE_PCT'] / 1e3, '.0f') + 'K' : format(datum['CONVERSION_RATE_PCT'], ',.0f')) : 'N/A'",
+                "as": "bigNumberText"
+              },
+              {
+                "calculate": "(isValid(datum['CONVERSION_RATE_PCT']) && isNumber(datum['CONVERSION_RATE_PCT'])) ? format(datum['CONVERSION_RATE_PCT'], ',.0f') : 'N/A'",
+                "as": "bigNumberFullText"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__toneKey"
+              },
+              {
+                "calculate": "!(isValid(datum['CONVERSION_RATE_PCT']) && isNumber(datum['CONVERSION_RATE_PCT'])) ? '#5d6a85' : ('#1e252f')",
+                "as": "__numberColor"
+              },
+              {
+                "calculate": "'neutral'",
+                "as": "__chartKey"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__lineColor"
+              },
+              {
+                "calculate": "'#3580f2'",
+                "as": "__chartColor"
+              }
+            ],
+            "layer": [
+              {
+                "name": "scorecard_number",
+                "transform": [
+                  {
+                    "window": [
+                      {
+                        "op": "row_number",
+                        "as": "__row"
+                      }
+                    ]
+                  },
+                  {
+                    "filter": "datum.__row == 1"
+                  }
+                ],
+                "mark": {
+                  "type": "text",
+                  "align": "center",
+                  "baseline": "middle",
+                  "fontWeight": 550,
+                  "fontSize": {
+                    "expr": "width >= 140 ? 36 : (width >= 90 ? 24 : 14)"
+                  },
+                  "limit": {
+                    "expr": "width - 8"
+                  },
+                  "color": {
+                    "expr": "datum['__numberColor']"
+                  }
+                },
+                "encoding": {
+                  "x": {
+                    "value": {
+                      "expr": "width / 2"
+                    }
+                  },
+                  "y": {
+                    "value": {
+                      "expr": "(height + 28) / 2"
+                    }
+                  },
+                  "text": {
+                    "field": "bigNumberText"
+                  }
+                }
+              }
+            ],
+            "config": {
+              "view": {
+                "stroke": null
+              },
+              "mark": {
+                "tooltip": false
+              }
+            },
+            "usermeta": {
+              "snowflake": {
+                "chartType": "scorecard",
+                "scorecardConfig": {
+                  "currentColumn": "CONVERSION_RATE_PCT",
+                  "labelField": "",
+                  "format": "decimal",
+                  "deltaColorMode": "increasesBetter",
+                  "comparisonMode": "manual",
+                  "prevColumn": "",
+                  "seriesField": "",
+                  "seriesBucketField": "",
+                  "seriesValueField": ""
+                },
+                "fullTextMarks": [
+                  {
+                    "mark": "scorecard_number_marks",
+                    "field": "bigNumberFullText"
+                  }
+                ]
+              }
+            },
+            "title": ""
+          },
+          "datasources": [
+            "ds-chart-deb24176f49e"
+          ]
+        },
+        {
+          "tile_id": "chart-3e598ea0b487",
+          "title": "Daily Revenue Trend (Days 1–3)",
+          "type": "chart",
+          "spec": {
+            "mark": "bar",
+            "encoding": {
+              "color": {
+                "field": "ORDER_DATE",
+                "type": "nominal"
+              },
+              "x": {
+                "field": "ORDER_DATE",
+                "type": "nominal"
+              },
+              "y": {
+                "field": "NET_REVENUE_THB",
+                "type": "quantitative",
+                "aggregate": "sum",
+                "axis": {
+                  "labelExpr": "abs(datum.value) >= 1000 ? format(datum.value, '.3~s') : format(datum.value, '')"
+                },
+                "stack": false
+              },
+              "tooltip": [
+                {
+                  "field": "ORDER_DATE"
+                },
+                {
+                  "field": "NET_REVENUE_THB",
+                  "aggregate": "sum"
+                },
+                {
+                  "field": "ORDER_DATE"
+                }
+              ],
+              "xOffset": {
+                "field": "ORDER_DATE",
+                "type": "nominal"
+              }
+            },
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "sum",
+                    "as": "__barCategoryTotal",
+                    "field": "NET_REVENUE_THB"
+                  }
+                ],
+                "groupby": [
+                  "ORDER_DATE"
+                ]
+              },
+              {
+                "window": [
+                  {
+                    "op": "dense_rank",
+                    "as": "__barCategoryRank"
+                  }
+                ],
+                "sort": [
+                  {
+                    "field": "__barCategoryTotal",
+                    "order": "descending"
+                  },
+                  {
+                    "field": "ORDER_DATE",
+                    "order": "ascending"
+                  }
+                ]
+              },
+              {
+                "calculate": "datum.__barCategoryRank <= 10 ? datum[\"ORDER_DATE\"] : \"Other\"",
+                "as": "ORDER_DATE"
+              }
+            ],
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "data": {
+              "name": "values"
+            },
+            "title": "",
+            "usermeta": {
+              "snowflake": {
+                "chartConfig": {
+                  "dataLabels": {
+                    "enabled": false
+                  },
+                  "format": {
+                    "abbreviateNumbers": true
+                  }
+                },
+                "chartType": "grouped-bar"
+              }
+            }
+          },
+          "datasources": [
+            "ds-chart-3e598ea0b487"
+          ]
+        },
+        {
+          "tile_id": "chart-b597add6059b",
+          "title": "Revenue by Product Category (THB)",
+          "type": "chart",
+          "spec": {
+            "mark": "bar",
+            "encoding": {
+              "color": {
+                "field": "CATEGORY",
+                "type": "nominal"
+              },
+              "x": {
+                "field": "CATEGORY",
+                "type": "nominal"
+              },
+              "y": {
+                "field": "NET_REVENUE_THB",
+                "type": "quantitative",
+                "aggregate": "sum",
+                "axis": {
+                  "labelExpr": "abs(datum.value) >= 1000 ? format(datum.value, '.3~s') : format(datum.value, '')"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "CATEGORY"
+                },
+                {
+                  "field": "NET_REVENUE_THB",
+                  "aggregate": "sum"
+                },
+                {
+                  "field": "CATEGORY"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "sum",
+                    "as": "__barCategoryTotal",
+                    "field": "NET_REVENUE_THB"
+                  }
+                ],
+                "groupby": [
+                  "CATEGORY"
+                ]
+              },
+              {
+                "window": [
+                  {
+                    "op": "dense_rank",
+                    "as": "__barCategoryRank"
+                  }
+                ],
+                "sort": [
+                  {
+                    "field": "__barCategoryTotal",
+                    "order": "descending"
+                  },
+                  {
+                    "field": "CATEGORY",
+                    "order": "ascending"
+                  }
+                ]
+              },
+              {
+                "calculate": "datum.__barCategoryRank <= 10 ? datum[\"CATEGORY\"] : \"Other\"",
+                "as": "CATEGORY"
+              }
+            ],
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "data": {
+              "name": "values"
+            },
+            "title": "",
+            "usermeta": {
+              "snowflake": {
+                "chartConfig": {
+                  "dataLabels": {
+                    "enabled": false
+                  },
+                  "format": {
+                    "abbreviateNumbers": true
+                  }
+                },
+                "chartType": "stacked-bar"
+              }
+            }
+          },
+          "datasources": [
+            "ds-chart-b597add6059b"
+          ]
+        },
+        {
+          "tile_id": "chart-1b503adc0cdb",
+          "title": "Revenue by Thai Payment Method",
+          "type": "chart",
+          "spec": {
+            "mark": "bar",
+            "encoding": {
+              "color": {
+                "field": "PAYMENT_METHOD",
+                "type": "nominal"
+              },
+              "x": {
+                "field": "PAYMENT_METHOD",
+                "type": "nominal",
+                "title": null
+              },
+              "y": {
+                "field": "NET_REVENUE_THB",
+                "type": "quantitative",
+                "aggregate": "sum",
+                "axis": {
+                  "labelExpr": "abs(datum.value) >= 1000 ? format(datum.value, '.3~s') : format(datum.value, '')"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "PAYMENT_METHOD",
+                  "title": null
+                },
+                {
+                  "field": "NET_REVENUE_THB",
+                  "aggregate": "sum"
+                },
+                {
+                  "field": "PAYMENT_METHOD"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "sum",
+                    "as": "__barCategoryTotal",
+                    "field": "NET_REVENUE_THB"
+                  }
+                ],
+                "groupby": [
+                  "PAYMENT_METHOD"
+                ]
+              },
+              {
+                "window": [
+                  {
+                    "op": "dense_rank",
+                    "as": "__barCategoryRank"
+                  }
+                ],
+                "sort": [
+                  {
+                    "field": "__barCategoryTotal",
+                    "order": "descending"
+                  },
+                  {
+                    "field": "PAYMENT_METHOD",
+                    "order": "ascending"
+                  }
+                ]
+              },
+              {
+                "calculate": "datum.__barCategoryRank <= 10 ? datum[\"PAYMENT_METHOD\"] : \"Other\"",
+                "as": "PAYMENT_METHOD"
+              }
+            ],
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "data": {
+              "name": "values"
+            },
+            "title": "",
+            "usermeta": {
+              "snowflake": {
+                "chartConfig": {
+                  "dataLabels": {
+                    "enabled": false
+                  },
+                  "format": {
+                    "abbreviateNumbers": true
+                  }
+                },
+                "chartType": "stacked-bar"
+              }
+            }
+          },
+          "datasources": [
+            "ds-chart-1b503adc0cdb"
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "tab-0": {
+      "meta": {
+        "default": true
+      },
+      "positions": {
+        "chart-82737890cc5c": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 2
+        },
+        "chart-1921b63a9bf7": {
+          "x": 4,
+          "y": 0,
+          "w": 4,
+          "h": 2
+        },
+        "chart-deb24176f49e": {
+          "x": 8,
+          "y": 0,
+          "w": 4,
+          "h": 2
+        },
+        "chart-3e598ea0b487": {
+          "x": 0,
+          "y": 2,
+          "w": 6,
+          "h": 3
+        },
+        "chart-b597add6059b": {
+          "x": 6,
+          "y": 2,
+          "w": 6,
+          "h": 3
+        },
+        "chart-1b503adc0cdb": {
+          "x": 0,
+          "y": 5,
+          "w": 12,
+          "h": 3
+        }
+      }
+    }
+  },
+  "datasources": {
+    "ds-chart-82737890cc5c": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "TOTAL_NET_REVENUE_THB",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT ROUND(SUM(net_amount), 2) AS total_net_revenue_thb\nFROM THAITASTE_SHOP.MARTS.FACT_SALES\nWHERE order_status <> 'CANCELLED';\n\n",
+      "filter_bindings": []
+    },
+    "ds-chart-1921b63a9bf7": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "TOTAL_ORDERS",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT COUNT(DISTINCT order_id) AS total_orders\nFROM THAITASTE_SHOP.MARTS.FACT_SALES\nWHERE order_status <> 'CANCELLED';\n",
+      "filter_bindings": []
+    },
+    "ds-chart-deb24176f49e": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "CONVERSION_RATE_PCT",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT ROUND(\n    COUNT(DISTINCT CASE WHEN event_type = 'purchase' THEN session_id END) \n    / NULLIF(COUNT(DISTINCT session_id), 0) * 100, \n    2\n) AS conversion_rate_pct\nFROM THAITASTE_SHOP.CLEAN.CLEAN_EVENTS;\n",
+      "filter_bindings": []
+    },
+    "ds-chart-3e598ea0b487": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "ORDER_DATE",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NET_REVENUE_THB",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT \n    TO_CHAR(d.full_date, 'YYYY-MM-DD') AS order_date,\n    SUM(f.net_amount)                  AS net_revenue_thb\nFROM THAITASTE_SHOP.MARTS.FACT_SALES f\nINNER JOIN THAITASTE_SHOP.MARTS.DIM_DATE d\n    ON f.order_date_key = d.date_key\nWHERE f.order_status <> 'CANCELLED'\nGROUP BY d.full_date\nORDER BY d.full_date;\n",
+      "filter_bindings": []
+    },
+    "ds-chart-b597add6059b": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "CATEGORY",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NET_REVENUE_THB",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT \n    p.category,\n    SUM(f.net_amount) AS net_revenue_thb\nFROM THAITASTE_SHOP.MARTS.FACT_SALES f\nINNER JOIN THAITASTE_SHOP.MARTS.DIM_PRODUCT p\n    ON f.product_key = p.product_key\nWHERE f.order_status <> 'CANCELLED'\nGROUP BY p.category\nORDER BY net_revenue_thb DESC;\n",
+      "filter_bindings": []
+    },
+    "ds-chart-1b503adc0cdb": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "PAYMENT_METHOD",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NET_REVENUE_THB",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT \n    payment_method,\n    SUM(net_amount) AS net_revenue_thb\nFROM THAITASTE_SHOP.MARTS.FACT_SALES\nWHERE order_status <> 'CANCELLED'\nGROUP BY payment_method\nORDER BY net_revenue_thb DESC;\n",
+      "filter_bindings": []
+    }
+  },
+  "siArtifactId": "1cb4e882-0208-4cf7-a1a4-94db65848b0d",
+  "siArtifactIdempotencyKey": "5dc9f04a-d62a-447e-bd4d-aa00d0176234"
+}

@@ -1,5 +1,7 @@
 # ThaiTaste Shop: End-to-End Snowflake Data Pipeline
 
+![ThaiTaste Shop Cover](img/thaitaste-cover.svg)
+
 An end-to-end data engineering and analytics project built in **Snowflake**. This project takes raw, messy daily sales and website clickstream files for **ThaiTaste Shop**—an online Thai retail store—and transforms them into a clean, automated, and secure **Star Schema** powering an executive dashboard.
 
 ---

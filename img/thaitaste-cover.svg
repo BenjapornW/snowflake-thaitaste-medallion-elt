@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="ThaiTaste Shop: End-to-End Snowflake Data Pipeline" xmlns:c2pa="http://c2pa.org/manifest">
+<title>ThaiTaste Shop: End-to-End Snowflake Data Pipeline</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9E0FF"/><stop offset="0.55" stop-color="#F3EEFF"/><stop offset="1" stop-color="#FFEFAE"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FD3FF"/><stop offset="1" stop-color="#1A8FD1"/></linearGradient>
+<filter id="sh" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2B1055" flood-opacity="0.12"/></filter>
+<pattern id="lai" width="26" height="14" patternUnits="userSpaceOnUse"><polygon points="13,1 22,7 13,13 4,7" fill="#FFC21A"/><circle cx="13" cy="7" r="2" fill="#A51931"/></pattern>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#6A3FD1" fill-opacity="0.10"/></pattern>
+<clipPath id="cc"><circle r="25"/></clipPath>
+<g id="arm"><line x1="0" y1="0" x2="0" y2="-64" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<polyline points="-17,-50 0,-34 17,-50" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-13,-26 0,-14 13,-26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<style>
+.hl{opacity:0;animation:hl 8.5s ease-in-out infinite}
+@keyframes hl{0%{opacity:0}4%{opacity:1}12%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.halo{transform-box:fill-box;transform-origin:center;animation:halo 4s ease-out infinite}
+@keyframes halo{0%{transform:scale(0.92);opacity:0.55}100%{transform:scale(1.28);opacity:0}}
+.arw{animation:arw 3s ease-in-out infinite;opacity:0.35}
+@keyframes arw{0%,100%{opacity:0.3}30%{opacity:1}60%{opacity:0.3}}
+.dot{animation:dot 2.4s ease-in-out infinite}
+@keyframes dot{0%,100%{opacity:0.25}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hl,.halo,.arw,.dot{animation:none}.arw{opacity:1}}
+</style>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#dots)"/>
+
+<!-- top Thai pattern band -->
+<rect width="1280" height="14" fill="#2B1055"/><rect width="1280" height="14" fill="url(#lai)"/>
+
+<!-- left column -->
+<rect x="60" y="78" width="36" height="5" rx="2.5" fill="#FFC21A"/>
+<text x="108" y="86" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="2.4" fill="#6A3FD1">END-TO-END DATA ENGINEERING PROJECT</text>
+
+<text x="58" y="172" font-family="Helvetica,Arial,sans-serif" font-size="70" font-weight="800" fill="#2B1055">ThaiTaste Shop</text>
+<text x="60" y="224" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#6A3FD1">Snowflake Data Pipeline</text>
+<text x="60" y="268" font-family="Helvetica,Arial,sans-serif" font-size="17.5" font-weight="500" fill="#4A4366">From messy daily CSV &amp; JSON files to a secure star schema</text>
+<text x="60" y="292" font-family="Helvetica,Arial,sans-serif" font-size="17.5" font-weight="500" fill="#4A4366">powering an executive dashboard.</text>
+
+<!-- layer flow -->
+<g font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" text-anchor="middle">
+<rect x="60" y="316" width="96" height="34" rx="17" fill="#fff" stroke="#CBB9F5"/><text x="108" y="338" fill="#2B1055">RAW</text>
+<path class="arw" style="animation-delay:0s" d="M164 333 h16 m-5-5 l5 5 -5 5" stroke="#6A3FD1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="188" y="316" width="96" height="34" rx="17" fill="#fff" stroke="#CBB9F5"/><text x="236" y="338" fill="#2B1055">CLEAN</text>
+<path class="arw" style="animation-delay:0.6s" d="M292 333 h16 m-5-5 l5 5 -5 5" stroke="#6A3FD1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="316" y="316" width="96" height="34" rx="17" fill="#FFC21A"/><text x="364" y="338" fill="#2B1055">MARTS</text>
+</g>
+
+<!-- KPIs -->
+<line x1="60" y1="384" x2="620" y2="384" stroke="#CBB9F5"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="60" y="428" font-size="34" font-weight="800" fill="#2B1055">14M</text>
+<text x="60" y="450" font-size="12.5" font-weight="600" fill="#6B6488">THB net revenue analyzed</text>
+<line x1="252" y1="398" x2="252" y2="452" stroke="#CBB9F5"/>
+<text x="272" y="428" font-size="34" font-weight="800" fill="#2B1055">6 / 6</text>
+<text x="272" y="450" font-size="12.5" font-weight="600" fill="#6B6488">data quality checks passed</text>
+<line x1="464" y1="398" x2="464" y2="452" stroke="#CBB9F5"/>
+<text x="484" y="428" font-size="34" font-weight="800" fill="#2B1055">6:00 AM</text>
+<circle class="dot" cx="632" cy="414" r="5" fill="#2FBF8F"/>
+<text x="484" y="450" font-size="12.5" font-weight="600" fill="#6B6488">daily run &#183; Asia/Bangkok</text>
+</g>
+
+<!-- Thai retail badges -->
+<text x="60" y="506" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#6A3FD1">ONLINE THAI RETAIL ANALYTICS</text>
+<g transform="translate(84 556)"><circle r="25" fill="#fff" stroke="#D9CCF7" stroke-width="1.5"/><g clip-path="url(#cc)"><g transform="scale(0.52) translate(0 12)"><ellipse cx="0" cy="8" rx="38" ry="9" fill="#2FBF8F"/>
+<ellipse cx="0" cy="-18" rx="9" ry="22" fill="#FF8FC1" transform="rotate(-62)"/><ellipse cx="0" cy="-18" rx="9" ry="22" fill="#FF8FC1" transform="rotate(62)"/><ellipse cx="0" cy="-18" rx="9" ry="22" fill="#FF6FAE" transform="rotate(-32)"/><ellipse cx="0" cy="-18" rx="9" ry="22" fill="#FF6FAE" transform="rotate(32)"/><ellipse cx="0" cy="-20" rx="9" ry="24" fill="#FFB3D6"/></g></g></g>
+<g transform="translate(144 556)"><circle r="25" fill="#fff" stroke="#D9CCF7" stroke-width="1.5"/><g clip-path="url(#cc)"><g transform="scale(0.34) translate(0 12)"><line x1="8" y1="-80" x2="14" y2="-22" stroke="#E62117" stroke-width="7" stroke-linecap="round"/>
+<polygon points="-30,-55 30,-55 22,52 -22,52" fill="#FFE9C7"/><polygon points="-27,-18 27,-18 22,52 -22,52" fill="#F2872B"/>
+<path d="M-27 -18 q9 -9 18 0 t18 0 t18 0" fill="#FFE9C7"/>
+<g fill="#fff" fill-opacity="0.6"><rect x="-17" y="-44" width="16" height="16" rx="3"/><rect x="2" y="-38" width="16" height="16" rx="3"/></g></g></g></g>
+<g transform="translate(204 556)"><circle r="25" fill="#fff" stroke="#D9CCF7" stroke-width="1.5"/><g clip-path="url(#cc)"><g transform="scale(0.3) translate(0 22)"><ellipse cx="0" cy="-14" rx="54" ry="30" fill="#F6C26B"/>
+<g fill="none" stroke="#E39A2D" stroke-width="5" stroke-linecap="round"><path d="M-42 -18 q10 -14 20 0 t20 0 t20 0 t20 0"/><path d="M-30 -6 q10 -10 20 0 t20 0 t20 0"/></g>
+<ellipse cx="-20" cy="-36" rx="17" ry="9" transform="rotate(-20 -20 -36)" fill="#FF7A59"/>
+<path d="M22 -26 a18 18 0 0 1 36 0 z" fill="#7ED957" transform="translate(4 2)"/>
+<path d="M-66 -2 H66 a66 58 0 0 1 -132 0 z" fill="#2A5CAA"/><rect x="-70" y="-8" width="140" height="12" rx="6" fill="#fff"/></g></g></g>
+<g transform="translate(264 556)"><circle r="25" fill="#fff" stroke="#D9CCF7" stroke-width="1.5"/><g clip-path="url(#cc)"><g transform="scale(0.27) translate(0 -6)"><ellipse cx="0" cy="24" rx="66" ry="20" fill="#2A5CAA"/><ellipse cx="0" cy="20" rx="58" ry="15" fill="#fff"/>
+<path d="M-36 18 q2 -40 34 -40 q34 0 38 40 z" fill="#FFFBF0" stroke="#E6DCC3" stroke-width="3"/>
+<path d="M12 0 q36 -8 52 16 q-34 12 -52 -16z" fill="#FFC21A" stroke="#E59400" stroke-width="3"/>
+<path d="M-12 4 q-34 -6 -52 16 q32 12 52 -16z" fill="#FFB000" stroke="#E59400" stroke-width="3"/></g></g></g>
+
+
+<!-- right panel -->
+<rect x="679" y="78" width="562" height="438" rx="26" fill="#fff" fill-opacity="0.55" stroke="#fff"/>
+<g transform="translate(695 100)" filter="url(#sh)">
+<rect width="530" height="108" rx="18" fill="#2B1055"/>
+<circle class="halo" cx="60" cy="54" r="38" fill="none" stroke="#5FD3FF" stroke-width="2.5"/>
+<circle cx="60" cy="54" r="36" fill="url(#hero)" stroke="#fff" stroke-opacity="0.7" stroke-width="3"/>
+<g transform="translate(60 54) scale(0.5)"><use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/></g>
+<text x="116" y="52" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#fff">Snowflake</text>
+<text x="116" y="78" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#D9C9FA">Cloud data platform &#183; Warehouse &#183; Streams &#183; Tasks</text>
+<rect x="392" y="18" width="116" height="24" rx="12" fill="#FFC21A"/>
+<text x="450" y="34.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.5" fill="#2B1055">CORE PLATFORM</text>
+</g>
+<g transform="translate(695 226)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:1.0s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#29B5E8"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#fff">SQL</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">SQL</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">Transformations</text></g>
+<g transform="translate(876 226)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:1.7s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#F5A623"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#fff">{ }</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">JSON</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">Nested events</text></g>
+<g transform="translate(1057 226)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:2.4s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#2FBF8F"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#fff">CSV</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">CSV</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">Batch ingestion</text></g>
+<g transform="translate(695 320)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:3.1s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#7C5CFC"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M17 24 q4-6 8 0 t8 0 t8 0"/><path d="M17 33 q4-6 8 0 t8 0 t8 0"/><path d="M17 42 q4-6 8 0 t8 0 t8 0"/></g></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">Streams</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">Incremental loads</text></g>
+<g transform="translate(876 320)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:3.8s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#FF5A5F"/><g stroke="#fff" stroke-width="2.5" fill="none"><path d="M20 32 L32 20 M20 32 L32 44 M32 20 L45 32 M32 44 L45 32"/></g><g fill="#fff"><circle cx="20" cy="32" r="4"/><circle cx="32" cy="20" r="4"/><circle cx="32" cy="44" r="4"/><circle cx="45" cy="32" r="4"/></g></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">Tasks / DAG</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">5-step schedule</text></g>
+<g transform="translate(1057 320)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:4.5s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#00B8A9"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">DT</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">Dynamic Tables</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">1h target lag</text></g>
+<g transform="translate(695 414)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:5.2s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#E94B8B"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#fff">***</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">Data Masking</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">PII protection</text></g>
+<g transform="translate(876 414)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:5.9s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#FFB400"/><polygon fill="#fff" points="32,17 36.5,27.5 48,28.5 39.5,36 42,47 32,41 22,47 24.5,36 16,28.5 27.5,27.5"/></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">Star Schema</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">DIM + FACT</text></g>
+<g transform="translate(1057 414)" filter="url(#sh)"><rect width="168" height="80" rx="14" fill="#fff" stroke="#E2D8FA"/>
+<rect class="hl" style="animation-delay:6.6s" x="1" y="1" width="166" height="78" rx="13" fill="#6A3FD1" fill-opacity="0.07" stroke="#6A3FD1" stroke-width="1.8"/>
+<g transform="translate(5 11) scale(0.9)"><rect x="10" y="10" width="44" height="44" rx="12" fill="#4C6EF5"/><text x="32" y="37" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="800" fill="#fff">SCD2</text></g>
+<text x="62" y="38" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#2B1055">SCD Type 2</text>
+<text x="62" y="55" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#6B6488">History tracking</text></g>
+
+<!-- Thai flag stripe -->
+<rect y="628" width="1280" height="2" fill="#A51931"/><rect y="630" width="1280" height="2" fill="#fff"/><rect y="632" width="1280" height="4" fill="#2D2A4A"/><rect y="636" width="1280" height="2" fill="#fff"/><rect y="638" width="1280" height="2" fill="#A51931"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4ODRiODY1OC01NDE2LTQwYmItYWJkNy0zMDZmODJhNjNkYzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI7ZiFbUHqUQFqzM2Fw3hFAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNjdiMDQ0ZS1jNjRkLTRhYjUtYjBiOC03NDhiZWNiYjZmYjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoipgzJ2ywSsmAyb6d2ZwltgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKjuuEHg9yycYfoLu52rutsi7I6/Venrl06URaaKzfwqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCCA8woc3Uw7KpeMWR0NbO0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPH1lPjw8crFes8atwf1FDImva0P5UMndYMLRm870FuhZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUD4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg4NGI4NjU4LTU0MTYtNDBiYi1hYmQ3LTMwNmY4MmE2M2RjOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFiOGFhMzI5LTIyZGEtNDY0Mi04ZTI5LTc0Nzc2ZmEyNmQyMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAqO64QeD3LJxh+gu7nau62yLsjr9V6euXTpRFporN/CqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/3tTXsUctCgnQtO2JieAc1+Z1Lma+112RxZMd/qfor+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbIIJa/DONpzEa6sx6WgaeUQZiClOwW+qjCF1StKn3uR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEMOkQBAHFd5yWzfIzkaajWdvOuWGR/aq79p/R5oTaAxwAKP96NoI+XbLuaMByVK3tKB0+5L+HG24mIOOjcugBU=</c2pa:manifest></metadata></svg>
